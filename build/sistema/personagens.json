@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nome": "Ariele",
+        "vida": 100,
+        "tipo": "LETALIS"
+    },
+    {
+        "id": 2,
+        "nome": "Camila",
+        "vida": 100,
+        "tipo": "GUERREIRO"
+    }
+]
