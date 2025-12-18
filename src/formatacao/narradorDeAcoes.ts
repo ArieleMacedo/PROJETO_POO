@@ -76,7 +76,7 @@ export class NarradorDeAcoes {
             saida+= `   ${this.eArqueiro} ${nomeDaOrigem} dispara flecha em ${this.escolherEmoji(alvo)} ${nomeDoAlvo} (ataque simples)
             \n   ${this.eDano} Dano: ${dano}\n`; 
         }
-
+    }
 
 
         if (origem instanceof Letalis) {
@@ -84,8 +84,6 @@ export class NarradorDeAcoes {
             \n   ${this.eDano} Dano: ${dano}\n`; 
 
         }
-        
-    }
 
         return saida;
     }
