@@ -5,17 +5,26 @@ import { tipoAcoes } from "../utils/tiposAcoes.js";
 import { Mago } from "../personagens/mago.js";
 import { Guerreiro } from "../personagens/guerreiro.js";
 import { Arqueiro } from "../personagens/arqueiro.js";
+<<<<<<< HEAD
 import { Letalis } from "../personagens/letalis.js";
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 import type { Personagem } from "../personagens/personagem.js";
 
 
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 export class NarradorDeAcoes {
     private static eMago = "🧙‍♂️✨"
     private static eGuerreiro = "🛡️⚔️"
     private static eArqueiro = "🏹🌲"
+<<<<<<< HEAD
     private static eLetalis = "morte";
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     private static eDano = "💥";
 
 
@@ -47,24 +56,36 @@ export class NarradorDeAcoes {
                 else {
                     saida+= `   ${this.eMago} ${nomeDaOrigem} lança magia em ${this.eMago} ${nomeDoAlvo}
                     \n   ${this.eDano}Dano: ${dano}\n`;
+<<<<<<< HEAD
                 }                
             }
 
             if (alvo instanceof Letalis) {
                 saida+= `   ${this.eMago} ${nomeDaOrigem} lança magia em ${this.eLetalis}  ${nomeDoAlvo}
                 \n   ${this.eDano}Dano: ${dano}\n`;
+=======
+                }
+
+                
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
             }
         }
 
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         if (origem instanceof Guerreiro) {
             saida+= `   ${this.eGuerreiro}  ${nomeDaOrigem} ataca ${this.escolherEmoji(alvo)} ${nomeDoAlvo} com sua espada
             \n   ${this.eDano} Dano: ${dano}\n`;   
         }
 
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         if (origem instanceof Arqueiro) {
             const tipoDeAtaque = acao.descricao;
 
@@ -78,6 +99,7 @@ export class NarradorDeAcoes {
         }
     }
 
+<<<<<<< HEAD
 
         if (origem instanceof Letalis) {
             saida+= `   ${this.eGuerreiro}  ${nomeDaOrigem} lança ataque letal contra ${this.escolherEmoji(alvo)} ${nomeDoAlvo}
@@ -85,6 +107,8 @@ export class NarradorDeAcoes {
 
         }
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         return saida;
     }
 
@@ -95,6 +119,7 @@ export class NarradorDeAcoes {
         else if (personagem instanceof Mago) {
             return this.eMago;
         }
+<<<<<<< HEAD
         else if (personagem instanceof Guerreiro) {
             return this.eGuerreiro;
         }
@@ -102,6 +127,11 @@ export class NarradorDeAcoes {
             return this.eLetalis;
         }
         return "sem emoji";
+=======
+        else {
+            return this.eGuerreiro;
+        }
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     }
 
 

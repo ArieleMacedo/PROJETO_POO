@@ -16,7 +16,10 @@ import { ApresentacaoTurno } from "../formatacao/apresentacaoTurno.js";
 import { ApresentacaoVencedor } from "../formatacao/apresentacaoVencedor.js";
 import { Tela } from "../utils/tela.js";
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 const limiteMinDeJogadores = 2;
 
 export class Jogo {
@@ -25,7 +28,10 @@ export class Jogo {
     private _gerenciadorNomes: GerenciadorNomes;
     private _tiposDePersonagem: TipoPersonagem[];
     private _narradorDeAcoes: NarradorDeAcoes;
+<<<<<<< HEAD
     private _contadorPersonagem = 1;
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     
     constructor() {
         this._personagens = carregarPersonagens();
@@ -33,7 +39,10 @@ export class Jogo {
         this._gerenciadorNomes = new GerenciadorNomes(this._personagens);
         this._tiposDePersonagem = TiposPersonagem;
         this._narradorDeAcoes = new NarradorDeAcoes();
+<<<<<<< HEAD
         this.atualizarContadorPersonagens();
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     }
 
     inserirPersonagem(personagem: Personagem): void {
@@ -41,9 +50,13 @@ export class Jogo {
             throw new PersonagemNomeDuplicadoException(personagem.nome);
         }
 
+<<<<<<< HEAD
         personagem.id = this._contadorPersonagem;
         this._personagens.push(personagem);
         this._contadorPersonagem++;
+=======
+        this._personagens.push(personagem);
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     }
 
     get personagens(): readonly Personagem[] {
@@ -148,6 +161,7 @@ export class Jogo {
         throw new BatalhaNaoEncontradoPeloIdException(idDaBatalha);
     }
 
+<<<<<<< HEAD
     private atualizarContadorPersonagens(): void {
     let maiorId = 0;
 
@@ -161,5 +175,7 @@ export class Jogo {
     }
 
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     
 }

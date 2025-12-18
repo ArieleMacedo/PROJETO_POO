@@ -1,6 +1,10 @@
 import { Tela } from "../utils/tela.js";
 import { Validador } from "../utils/validador.js";
+<<<<<<< HEAD
 import { AplicacaoException } from "../utils/excecoes.js";
+=======
+import { qtdInsufienteDePersonagensException } from "../utils/excecoes.js";
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 import { LimparTela } from "../utils/limparTela.js";
 export class BatalhaController {
     jogo;
@@ -13,7 +17,11 @@ export class BatalhaController {
             Tela.erro("Operação cancelada.\nQuantidade insuficiente de personagens para iniciar batalha.");
             return;
         }
+<<<<<<< HEAD
         const qtdJogadores = Validador.lerNumLimiteMin("Insira a quantidade de jogadores: ", limiteMin);
+=======
+        const qtdJogadores = Validador.lerNumLimiteMin("Insira a quantidade de jogadores: ", 2);
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         if (qtdJogadores > this.jogo.personagens.length) {
             LimparTela.limpar();
             Tela.erro(`Operação cancelada.\n\nVocê deseja iniciar a batalha com ${qtdJogadores} personagens, entretanto só existem ${this.jogo.personagens.length} cadastrados no log do jogo.`);
@@ -26,7 +34,11 @@ export class BatalhaController {
             this.jogo.realizarBatalha(personagensEscolhidos);
         }
         catch (erro) {
+<<<<<<< HEAD
             if (erro instanceof AplicacaoException) {
+=======
+            if (erro instanceof qtdInsufienteDePersonagensException) {
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
                 Tela.erro(erro.message);
             }
             else {

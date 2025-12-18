@@ -18,22 +18,32 @@ export class Jogo {
     _gerenciadorNomes;
     _tiposDePersonagem;
     _narradorDeAcoes;
+<<<<<<< HEAD
     _contadorPersonagem = 1;
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     constructor() {
         this._personagens = carregarPersonagens();
         this._batalhas = carregarBatalhas(this._personagens);
         this._gerenciadorNomes = new GerenciadorNomes(this._personagens);
         this._tiposDePersonagem = TiposPersonagem;
         this._narradorDeAcoes = new NarradorDeAcoes();
+<<<<<<< HEAD
         this.atualizarContadorPersonagens();
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     }
     inserirPersonagem(personagem) {
         if (this._gerenciadorNomes.ehNomeDuplicado(personagem.nome)) {
             throw new PersonagemNomeDuplicadoException(personagem.nome);
         }
+<<<<<<< HEAD
         personagem.id = this._contadorPersonagem;
         this._personagens.push(personagem);
         this._contadorPersonagem++;
+=======
+        this._personagens.push(personagem);
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     }
     get personagens() {
         return [...this._personagens];
@@ -113,6 +123,7 @@ export class Jogo {
             return batalhaEncontrada;
         throw new BatalhaNaoEncontradoPeloIdException(idDaBatalha);
     }
+<<<<<<< HEAD
     atualizarContadorPersonagens() {
         let maiorId = 0;
         for (const p of this._personagens) {
@@ -122,5 +133,7 @@ export class Jogo {
         }
         this._contadorPersonagem = maiorId + 1;
     }
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 }
 //# sourceMappingURL=jogo.js.map

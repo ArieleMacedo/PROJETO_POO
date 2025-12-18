@@ -3,7 +3,11 @@ export class Arqueiro extends Personagem {
     _ataqueMultiplo;
     constructor(nome) {
         super(nome);
+<<<<<<< HEAD
         super.ataque = 20;
+=======
+        super.ataque = 15;
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         this._ataqueMultiplo = 3;
         this._tipo = "ARQUEIRO";
     }

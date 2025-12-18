@@ -15,14 +15,21 @@ export class cadastroPersonagem {
         Tela.titulo("CADASTRO DE PERSONAGEM");
 
         const classeEscolhida = this.escolherTipoPersonagem();
+<<<<<<< HEAD
 
+=======
+        console.log("");
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 
         const nome = this.lerNome();
         console.log("\n");
 
         const novoPersonagem = new classeEscolhida(nome);
+<<<<<<< HEAD
         console.log(novoPersonagem);
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 
         this.inserir(novoPersonagem);
     }
@@ -59,6 +66,10 @@ export class cadastroPersonagem {
         catch (erro) {
             LimparTela.limpar();
             Tela.erro((erro as Error).message);
+<<<<<<< HEAD
+=======
+            Personagem.contador--;
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         }
     }
 

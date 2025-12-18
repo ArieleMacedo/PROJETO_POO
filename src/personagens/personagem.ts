@@ -5,6 +5,10 @@ import type { Acao } from "../batalha/acao.js";
 
 
 export class Personagem {
+<<<<<<< HEAD
+=======
+    static contador: number = 1;
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     private _id: number;
     private _nome: string;
     private _vida: number;
@@ -13,7 +17,11 @@ export class Personagem {
     protected _tipo!: string;
 
     constructor(nome: string) {
+<<<<<<< HEAD
         this._id = 0;
+=======
+        this._id = Personagem.contador++;
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         this._nome = nome;
         this._vida = 100;
         this._ataque = 0;
@@ -24,10 +32,13 @@ export class Personagem {
         return this._id;
     }
 
+<<<<<<< HEAD
     set id(id: number) {
         this._id = id;
     }
 
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     get nome(): string {
         return this._nome;
     }

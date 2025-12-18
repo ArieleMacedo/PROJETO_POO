@@ -2,6 +2,10 @@ import { AplicacaoException } from "../utils/excecoes.js";
 import { tipoAcoes } from "../utils/tiposAcoes.js";
 import { AcaoFactory } from "../batalha/acaoFactory.js";
 export class Personagem {
+<<<<<<< HEAD
+=======
+    static contador = 1;
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     _id;
     _nome;
     _vida;
@@ -9,7 +13,11 @@ export class Personagem {
     _historico;
     _tipo;
     constructor(nome) {
+<<<<<<< HEAD
         this._id = 0;
+=======
+        this._id = Personagem.contador++;
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
         this._nome = nome;
         this._vida = 100;
         this._ataque = 0;
@@ -18,9 +26,12 @@ export class Personagem {
     get id() {
         return this._id;
     }
+<<<<<<< HEAD
     set id(id) {
         this._id = id;
     }
+=======
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     get nome() {
         return this._nome;
     }

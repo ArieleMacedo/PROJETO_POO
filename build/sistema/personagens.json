@@ -1,6 +1,7 @@
 [
     {
         "id": 1,
+<<<<<<< HEAD
         "nome": "Ariele",
         "vida": 100,
         "tipo": "LETALIS"
@@ -10,5 +11,22 @@
         "nome": "Camila",
         "vida": 100,
         "tipo": "GUERREIRO"
+=======
+        "nome": "Camila",
+        "vida": 100,
+        "tipo": "GUERREIRO"
+    },
+    {
+        "id": 2,
+        "nome": "Ariele",
+        "vida": 100,
+        "tipo": "MAGO"
+    },
+    {
+        "id": 3,
+        "nome": "Joao",
+        "vida": 100,
+        "tipo": "ARQUEIRO"
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
     }
 ]

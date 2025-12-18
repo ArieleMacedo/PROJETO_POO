@@ -3,7 +3,11 @@ import type { Personagem } from "../personagens/personagem.js";
 import { Tela } from "../utils/tela.js";
 import { Validador } from "../utils/validador.js";
 import type { Jogo } from "./jogo.js";
+<<<<<<< HEAD
 import { AplicacaoException } from "../utils/excecoes.js";
+=======
+import { qtdInsufienteDePersonagensException } from "../utils/excecoes.js";
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 import { LimparTela } from "../utils/limparTela.js";
 
 export class BatalhaController {
@@ -21,7 +25,11 @@ export class BatalhaController {
             return;
         }
 
+<<<<<<< HEAD
         const qtdJogadores = Validador.lerNumLimiteMin("Insira a quantidade de jogadores: ", limiteMin);
+=======
+        const qtdJogadores = Validador.lerNumLimiteMin("Insira a quantidade de jogadores: ", 2);
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
 
         if (qtdJogadores > this.jogo.personagens.length) {
             LimparTela.limpar();
@@ -38,7 +46,11 @@ export class BatalhaController {
         }
 
         catch (erro) {
+<<<<<<< HEAD
             if (erro instanceof AplicacaoException) {
+=======
+            if (erro instanceof qtdInsufienteDePersonagensException) {
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
                 Tela.erro(erro.message);
             }
             else {

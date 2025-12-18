@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 {"version":3,"file":"tiposAcoes.js","sourceRoot":"","sources":["../../src/utils/tiposAcoes.ts"],"names":[],"mappings":"AAAA,MAAM,CAAN,IAAY,SAMX;AAND,WAAY,SAAS;IACjB,8BAAiB,CAAA;IACjB,8CAAiC,CAAA;IACjC,4BAAe,CAAA;IACf,kCAAqB,CAAA;IACrB,wCAA2B,CAAA;AAC/B,CAAC,EANW,SAAS,KAAT,SAAS,QAMpB"}
+=======
+{"version":3,"file":"tiposAcoes.js","sourceRoot":"","sources":["../../src/utils/tiposAcoes.ts"],"names":[],"mappings":"AAAA,MAAM,CAAN,IAAY,SAKX;AALD,WAAY,SAAS;IACjB,8BAAiB,CAAA;IACjB,8CAAiC,CAAA;IACjC,4BAAe,CAAA;IACf,kCAAqB,CAAA;AACzB,CAAC,EALW,SAAS,KAAT,SAAS,QAKpB"}
+>>>>>>> f01e5824f4a4399afab2471581f3e964d618b177
